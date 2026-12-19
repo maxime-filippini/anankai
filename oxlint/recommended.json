@@ -1,0 +1,50 @@
+{
+  "$schema": "../node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import"],
+  "jsPlugins": ["anankai/oxlint/anti-slop", "anankai/oxlint/anankai"],
+  "rules": {
+    "anti-slop/no-chained-type-assertions": "error",
+    "anti-slop/no-conditional-empty-object-spread": "error",
+    "anti-slop/no-known-value-widening": "error",
+    "anti-slop/no-object-parameters": "error",
+    "anti-slop/no-record-type": "error",
+    "anti-slop/no-runtime-typeof": "error",
+    "anti-slop/no-unknown-parameters": "error",
+    "anti-slop/no-unknown-type-aliases": "error",
+    "anti-slop/no-widen-then-assert": "error",
+    "anankai/no-service-constructor-imports": "error",
+    "anankai/require-option-for-optional-values": "error",
+    "typescript/consistent-type-assertions": [
+      "error",
+      {
+        "assertionStyle": "never"
+      }
+    ],
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "error"
+  },
+  "overrides": [
+    {
+      "files": ["apps/**", "packages/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": [
+                  "alchemy",
+                  "alchemy/*",
+                  "@alchemy.run/*",
+                  "@cloudflare/*",
+                  "cloudflare:*"
+                ],
+                "message": "Only infra/ may depend on Alchemy or Cloudflare. Depend on an application service contract and let infra/ provide it."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
