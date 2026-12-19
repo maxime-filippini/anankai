@@ -1,0 +1,71 @@
+[
+  {
+    "repo": "Effect-TS/effect",
+    "commit": "c57469400116baa814bac49ef92ca894a71ecd6b",
+    "sparse": ["ai-docs", "examples", "packages/effect", "packages/sql/d1", "packages/vitest"],
+    "files": [
+      "packages/effect/src/Context.ts",
+      "packages/effect/src/Layer.ts",
+      "packages/effect/src/Schema.ts",
+      "packages/effect/src/ai/McpServer.ts",
+      "packages/effect/src/ai/McpTest.ts",
+      "packages/sql/d1/src/D1Client.ts",
+      "packages/vitest/README.md"
+    ]
+  },
+  {
+    "repo": "alchemy-run/alchemy",
+    "commit": "0b0f554c8d4df8297631d2d02fe4b3e9c829bdad",
+    "sparse": ["examples", "packages/alchemy", "packages/cloudflare", "packages/sql"],
+    "files": [
+      "packages/cloudflare/src/Access/Application.ts",
+      "packages/cloudflare/src/Access/Policy.ts",
+      "packages/cloudflare/src/Workers/Worker.ts",
+      "packages/cloudflare/src/D1/ApplyMigrations.ts",
+      "packages/sql/src/D1.ts"
+    ]
+  },
+  {
+    "repo": "alchemy-run/distilled",
+    "commit": "9b642abb3a828a755dacefe344c0f7533b4ec5eb",
+    "sparse": ["packages/cloudflare", "packages/core", "scripts"],
+    "files": [
+      "packages/core/src/sensitive.ts",
+      "packages/core/src/pagination.ts",
+      "packages/cloudflare/src/retry.ts",
+      "packages/cloudflare/src/credentials.ts"
+    ]
+  },
+  {
+    "repo": "dmmulroy/overseer",
+    "commit": "9810d13bb930144ba92a00bc99401fcb886cb8e7",
+    "sparse": ["apps", "docs", "packages", "tools"],
+    "files": [
+      "AGENT.md",
+      "docs/coding-standards.md",
+      "docs/errors.md",
+      "docs/testing.md",
+      "apps/api/src/domain/workspace.ts",
+      "apps/api/test/e2e/suites/workspace-test-suite.ts",
+      "apps/api/alchemy.run.ts",
+      "tools/oxlint/anti-slop-plugin.ts"
+    ]
+  },
+  {
+    "repo": "dmmulroy/cf-twitch",
+    "commit": "453f60615aed59462979cf0d8ad342a1b75e4fa0",
+    "sparse": [],
+    "files": [
+      "apps/api/src/runtime/twitch-worker.ts",
+      "apps/api/src/runtime/twitch-telemetry.ts",
+      "docs/verification.md",
+      "apps/api/alchemy.run.ts"
+    ]
+  },
+  {
+    "repo": "dmmulroy/cf-workflow-pool",
+    "commit": "73e0f2f5d3b72d85a17384638716c4b0490e16aa",
+    "sparse": [],
+    "files": ["packages/wf-pool/src/workflow-pool.ts", "packages/wf-pool/src/workflow-pool-run.ts"]
+  }
+]
