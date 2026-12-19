@@ -4,6 +4,10 @@
 
 Strict TypeScript with explicit package exports and no unchecked indexing. Node 24 for local tooling, pnpm 11 with an exact package manager version and a committed lockfile, Oxlint and Oxfmt. Cloudflare Workers run the application. Test code in its real runtime where the distinction matters. Keep command names consistent across apps per [testing](testing.md). Extend the [shared lint configuration](linting.md) and keep its rules at error level.
 
+### Python
+
+Some projects also run Python outside Workers, such as scripts executed in a sandbox. Keep it in one uv project per repository with a committed `uv.lock`, the interpreter recorded in `.python-version` and exact pins for development tools. Set `exclude-newer` to the same minimum release age as pnpm. Format and lint with Ruff, check types with ty with `error-on-warning` enabled, and test with pytest. Run them from the root scripts, so `pnpm check` still verifies the whole repository. Annotate public functions and parse external input at its boundary, as in TypeScript.
+
 Use idiomatic [Effect v4](effect.md). Check installed versions before adopting examples. Prefer existing capabilities, then Effect, then web or Cloudflare primitives, then a maintained dependency. Explain any dependency's purpose, runtime support, permissions, maintenance and bundle impact. Escalate cryptography, identity, sensitive processing and new external data destinations for review. Avoid adding a second validation or framework stack for convenience.
 
 ## Code a reader can follow
