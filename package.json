@@ -1,0 +1,44 @@
+{
+  "name": "anankai",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "dist",
+    "oxlint/recommended.json"
+  ],
+  "type": "module",
+  "exports": {
+    "./oxlint/anti-slop": "./dist/oxlint/anti-slop-plugin.js",
+    "./oxlint/anankai": "./dist/oxlint/anankai-plugin.js",
+    "./oxlint/recommended.json": "./oxlint/recommended.json"
+  },
+  "scripts": {
+    "references:sync": "node scripts/sync-references.ts",
+    "references:check": "node scripts/sync-references.ts --check",
+    "check:guidance": "node scripts/check.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "oxlint",
+    "format": "oxfmt --write scripts oxlint vitest.config.ts *.json references/repositories.json",
+    "check": "oxfmt --check scripts oxlint vitest.config.ts *.json references/repositories.json && pnpm check:dist && pnpm lint && pnpm typecheck && pnpm test && pnpm check:guidance",
+    "build": "tsc -p tsconfig.build.json",
+    "check:dist": "node scripts/check-dist.ts"
+  },
+  "dependencies": {
+    "@effect/platform-node-shared": "4.2.1",
+    "@oxlint/plugins": "1.98.0",
+    "effect": "4.2.1"
+  },
+  "devDependencies": {
+    "@effect/vitest": "4.2.1",
+    "@types/node": "24.19.5",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "pnpm@11.23.0"
+}
