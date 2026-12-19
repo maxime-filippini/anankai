@@ -2,7 +2,7 @@
 
 ## Before changing a project
 
-1. Check the project's instructions, branch, status, package scripts, version pins, recorded Anankai baseline and relevant decisions. Keep changes scoped to the requested repositories.
+1. Check the project's instructions, branch, status, package scripts, version pins, Anankai lint pin and relevant decisions. Keep changes scoped to the requested repositories.
 2. Research technical facts in the checkout, installed docs and [references](../references/README.md). For unresolved user decisions, ask independent questions together with concrete recommendations. Wait on answers that affect the design. Routine implementation choices belong to the agent.
 3. For a behavior change, identify callers, data ownership, invariants, examples and the smallest observable test. For a new interface, agree on the [access matrix](../templates/access-matrix.md) before exposing data. Discuss product ambiguity, new sensitive categories, cross-app integration, significant dependencies and changes affecting platform consumers.
 4. Confirm the target branch in each repository and start a focused branch from it. Follow [coding standards](coding-standards.md), [architecture](architecture.md) and [testing](testing.md).
@@ -42,6 +42,6 @@ Routine development includes publishing a branch for PR review and pushing follo
 
 ## Maintaining the rules
 
-For a reusable lesson, propose the smallest update to its authoritative guide or executable check and list affected consumers. Avoid relaxing security or changing conventions silently. Each consumer records the reviewed Anankai commit it follows. Track upgrades in ordinary project changes. Record expensive or surprising trade-offs with the [decision template](../templates/adr.md).
+For a reusable lesson, propose the smallest update to its authoritative guide or executable check and list affected consumers. Avoid relaxing security or changing conventions silently. Merged guidance applies to every consumer at once. Track lint rule upgrades in ordinary project changes. Record expensive or surprising trade-offs with the [decision template](../templates/adr.md).
 
 The discovery, testing, diagnosis, module design, review and writing workflows here are original adaptations informed by the grilling, tdd, diagnosing-bugs, codebase-design, code-review and writing-for-agents skills from the [Matt Pocock skills collection](https://github.com/mattpocock/skills). No global skill installation is required.

@@ -2,9 +2,9 @@
 
 <One sentence on the problem and its users.>
 
-## Load the baseline
+## Follow Anankai
 
-Reviewed Anankai commit `<full SHA>`. Read [Anankai's agent guide](https://github.com/maxime-filippini/anankai/blob/<full SHA>/AGENTS.md) at that revision, or a local checkout verified to be at it, and follow its task pointers. Add any product policy repository the project also follows, with its own reviewed commit. Resolve conflicting standards before changing the affected boundary. If the baseline is unavailable, inspect locally and explain what remains unverified.
+Sessions normally start in the Anankai checkout at `<local path>`, where its skills load. A session started here first reads [Anankai's agent guide](https://github.com/maxime-filippini/anankai/blob/main/AGENTS.md) from `main` and follows its task pointers. Only the lint rules are pinned, in `package.json`. Update them through Anankai's upgrade workflow. Add any product policy repository the project also follows. Resolve conflicting standards before changing the affected boundary. If Anankai is unavailable, inspect locally and explain what remains unverified.
 
 Use only synthetic data and local checks by default. Keep production credentials and records out of this session. Require specific approval for live data, deployments, destructive actions, new permissions and recurring costs. Never trust a tool's requested identity.
 

@@ -16,4 +16,4 @@ Use idiomatic [Effect v4](effect.md). Check installed versions before adopting e
 
 ## Changing a dependency
 
-Review release notes and local source, update the smallest compatible set, regenerate the lockfile with pnpm, and inspect changed scripts and new transitive packages. Preserve package-age and build-script safeguards. Check one Effect runtime, local verification and consumer compatibility. Use the [upgrade skill](../.agents/skills/anankai-upgrade/SKILL.md) when adopting a new Anankai baseline.
+Review release notes and local source, update the smallest compatible set, regenerate the lockfile with pnpm, and inspect changed scripts and new transitive packages. Preserve package-age and build-script safeguards. Check one Effect runtime, local verification and consumer compatibility. Use the [upgrade skill](../.agents/skills/anankai-upgrade/SKILL.md) when adopting new Anankai lint rules.
