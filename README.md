@@ -8,7 +8,7 @@ The name joins Ananke, the Greek personification of necessity whom even the gods
 
 ## Use it in a project
 
-1. Copy the [project guide template](templates/project-agents.md) into the project's `AGENTS.md`.
+1. Copy the [project guide template](templates/project-agents.md) into the project's `AGENTS.md`. Keep its link to this repository and check the project out beside Anankai, since agents find projects that way.
 2. Install the lint rules pinned to a reviewed commit and extend [the shared configuration](docs/linting.md#adopt-the-configuration).
 3. Install the [PR template](.github/pull_request_template.md) at the same path, or adapt the project's existing one.
 4. Adopt later lint rules through the [upgrade workflow](.agents/skills/anankai-upgrade/SKILL.md).
